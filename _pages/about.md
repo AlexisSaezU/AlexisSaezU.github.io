@@ -21,7 +21,10 @@ Welcome! I am a postdoctoral researcher in the <a href='https://www.gps.caltech.
 
 My research focuses on thermo-hydro-mechanical coupling in the deformation and failure of geological materials and fault systems, with applications to geohazards and subsurface technologies for the energy transition. I combine theoretical mechanics, applied mathematics, computational mechanics, and laboratory experiments to develop physical models informed by geological, geophysical, and laboratory observations. I use these models to explain and interpret observations and to uncover the fundamental physical mechanisms governing the behavior of these systems. Through a deeper understanding of the underlying physical mechanisms, I seek to improve our ability to forecast and manage the behavior of geological systems, contributing to geohazard mitigation and the safe and sustainable use of the subsurface.
 
-During my PhD, I worked primarily on fluid-driven frictional ruptures and their applications to injection-induced seismicity, a key challenge for the safe deployment of geo-energy technologies that are critical to the decarbonization of our energy systems, such as deep geothermal energy and geological CO₂ storage. Currently, I am investigating the physical mechanisms that control:
+During my PhD, I worked primarily on fluid-driven frictional ruptures and their applications to injection-induced seismicity, a key challenge for the safe deployment of geo-energy technologies that are critical to the decarbonization of our energy systems, such as deep geothermal energy and geological CO₂ storage.
+
+In my postdoc at Caltech, I am working on:
+
 - Fault segmentation patterns observed in historical and paleoseismic records along major plate-boundary faults
 - The connection between metamorphic dehydration reactions and slow earthquakes in subduction zones
 - The spatio-temporal dynamics of earthquake swarms in fluid-rich environments and fault networks
