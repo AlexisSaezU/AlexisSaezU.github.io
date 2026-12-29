@@ -7,31 +7,25 @@ nav: true
 nav_order: 3
 ---
 
-<!-- _pages/publications.md -->
-<h2>Journal Articles</h2>
 <div class="publications">
+  <h2>Refereed Journal Articles</h2>
+  {% bibliography --group_by none -q @article %}
 
-{% bibliography -q @article %}
+  <h2>Refereed Conference Publications</h2>
+  {% bibliography --group_by none -q @inproceedings[refereed=true] %}
 
-</div>
+  <h2>Other Conference Proceedings</h2>
+  {% bibliography --group_by none -q @inproceedings[refereed=false] %}
 
-<h2>Articles Under Review</h2>
-<div class="publications">
+  <h2>Research Software</h2>
+  {% bibliography --group_by none -q @misc[howpublished=Zenodo] %}
 
-{% bibliography -q @unpublished %}
+  <h2>Selected Conference Abstracts</h2>
+  {% bibliography --group_by none -q @misc[link_label=Abstract] %}
 
-</div>
+  <h2>Manuscripts Under Review or Revision</h2>
+  {% bibliography --group_by none -q @unpublished %}
 
-<h2>Proceedings/Conference Articles</h2>
-<div class="publications">
-
-{% bibliography -q @proceedings,@inproceedings,@incollection %}
-
-</div>
-
-<h2>Thesis</h2>
-<div class="publications">
-
-{% bibliography -q @phdthesis,@mastersthesis %}
-
+  <h2>Doctoral Thesis</h2>
+  {% bibliography --group_by none -q @phdthesis %}
 </div>
